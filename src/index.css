@@ -1,0 +1,47 @@
+/* Small brand layer on top of Bootstrap */
+:root {
+  --gate-gold: #c9a227;
+  --gate-gold-light: #f0c84a;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.btn-gate {
+  background: var(--gate-gold);
+  border-color: var(--gate-gold);
+  color: #111;
+  font-weight: 600;
+}
+
+.btn-gate:hover,
+.btn-gate:focus {
+  background: var(--gate-gold-light);
+  border-color: var(--gate-gold-light);
+  color: #111;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2b2208 100%);
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.hero h1 {
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.event-card {
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gate-gold) !important;
+}
+
+.stat-card .display-6 {
+  color: var(--gate-gold-light);
+  font-weight: 700;
+}

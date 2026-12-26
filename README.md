@@ -1,19 +1,11 @@
-# GatePass
+# GatePass Frontend
 
-Event ticketing platform built with the MERN stack (MongoDB, Express, React, Node).
-Web Programming II final project.
+React (Vite) + Bootstrap + React Router. Talks to the GatePass REST API.
 
-- `/backend`  Express + MongoDB REST API (JWT auth, Admin and Customer roles)
-- `/frontend` React app (Vite + Tailwind)
-- `API.md`    Endpoint list the frontend must use
-
-## Run the backend
 ```
-cd backend
 npm install
-cp .env.example .env   # then fill in MONGO_URI and JWT_SECRET
-npm run seed           # creates the admin + sample events
-npm run dev            # http://localhost:5000
+npm run dev      # http://localhost:5173
+npm run build    # production build in /dist
 ```
 
-Default admin (from .env): admin@gatepass.com / Admin123!
+The API address comes from `VITE_API_URL` (see `.env.example`).
